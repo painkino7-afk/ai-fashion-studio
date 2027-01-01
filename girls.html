@@ -1,1 +1,234 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girls Fashion | AI Fashion Studio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0c0c10;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #e99bda;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 75px 7%;
+  text-align: center;
+  background: radial-gradient(circle at top, #542747, #0c0c10 70%);
+}
+
+.tag {
+  color: #f0a8e4;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 60px);
+  margin-top: 20px;
+}
+
+h1 span {
+  color: #e99bda;
+}
+
+.hero p {
+  color: #aaa;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+section {
+  padding: 45px 7%;
+}
+
+.subtitle {
+  color: #999;
+  margin: 12px 0 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  min-height: 180px;
+  border: 1px solid #493346;
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(145deg, #59304e, #17171d);
+}
+
+.card:nth-child(2) {
+  background: linear-gradient(145deg, #44365a, #17171d);
+}
+
+.card:nth-child(3) {
+  background: linear-gradient(145deg, #59442f, #17171d);
+}
+
+.card:nth-child(4) {
+  background: linear-gradient(145deg, #35465a, #17171d);
+}
+
+.card h3 {
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-block;
+  background: #e99bda;
+  color: #111;
+  padding: 14px 23px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 22px;
+}
+
+.studio {
+  background: #191820;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #493346;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+  border-top: 1px solid #333;
+}
+
+@media(max-width: 500px) {
+  .grid {
+    gap: 12px;
+  }
+
+  .card {
+    min-height: 155px;
+    padding: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AI <span>FASHION</span></div>
+  <a href="index.html">← Home</a>
+</header>
+
+<div class="hero">
+  <div class="tag">GIRLS FASHION COLLECTION</div>
+
+  <h1>Explore Your<br>
+  <span>Unique Style</span></h1>
+
+  <p>
+    Discover beautiful outfits, modern styles,
+    casual fashion and special occasion collections.
+  </p>
+
+  <a href="index.html#studio" class="btn">
+    Explore AI Fashion →
+  </a>
+</div>
+
+<section>
+  <h2>Explore Girls Fashion</h2>
+  <p class="subtitle">
+    Find your favourite fashion collection.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Western Wear</h3>
+      <p>Modern tops, dresses and stylish outfits.</p>
+    </div>
+
+    <div class="card">
+      <h3>Traditional Wear</h3>
+      <p>Ethnic suits, kurtis and festive outfits.</p>
+    </div>
+
+    <div class="card">
+      <h3>Casual Wear</h3>
+      <p>Comfortable everyday clothing styles.</p>
+    </div>
+
+    <div class="card">
+      <h3>Party Wear</h3>
+      <p>Special occasion and celebration outfits.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="studio">
+    <h2>Create Your Own Fashion</h2>
+
+    <p class="subtitle">
+      Explore creative fashion ideas with AI Fashion Studio.
+    </p>
+
+    <a href="index.html#studio" class="btn">
+      Open AI Studio →
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2027 AI Fashion Studio
+  <p style="margin-top:10px;">
+    Create Your Style. Express Yourself.
+  </p>
+</footer>
+
+</body>
+</html>
+
